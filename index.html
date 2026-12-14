@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08111f">
+<meta name="description" content="RADIO OFFLINE MAX - interfaz de radio sin Internet">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<title>RADIO OFFLINE MAX</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="brand-icon">◉</span><div><b>RADIO OFFLINE</b><small>MAX · RECEPTOR LOCAL</small></div></div>
+  <span class="offline"><i></i> SIN INTERNET</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">CENTRO DE RADIO</div>
+    <h1>Tu radio.<br><em>Sin conexión.</em></h1>
+    <p>Interfaz local para organizar tu experiencia de radio en Android.</p>
+  </section>
+
+  <section class="tuner panel">
+    <div class="section-head"><span>SINTONIZADOR</span><span class="chip">FM</span></div>
+    <div class="dial-wrap">
+      <div class="frequency"><strong id="frequency">98.5</strong><span>MHz</span></div>
+      <div class="dial"><div class="dial-arc"></div><div class="needle"></div><div class="dial-center"></div>
+        <div class="dial-label left">87.5</div><div class="dial-label right">108.0</div>
+      </div>
+    </div>
+    <div class="station-name" id="stationName">Sintonizador FM del teléfono</div>
+    <p class="hint">Esta web no puede acceder directamente al chip FM. Usa el botón para abrir la radio FM del teléfono, si está disponible.</p>
+    <button class="primary" id="openFm">↗ Abrir radio FM del teléfono</button>
+    <div class="button-row">
+      <button class="secondary" id="lower">− 0.1</button>
+      <button class="secondary" id="higher">+ 0.1</button>
+      <button class="secondary" id="reset">Reiniciar</button>
+    </div>
+    <div class="notice" id="fmNotice" role="status">La frecuencia mostrada es una referencia visual; cambiarla aquí no sintoniza el hardware.</div>
+  </section>
+
+  <section class="grid">
+    <article class="panel feature">
+      <div class="feature-icon">♡</div><div><b>Favoritos</b><small>Guarda frecuencias preferidas</small></div>
+      <button class="icon-btn" id="saveFav" aria-label="Guardar favorito">＋</button>
+    </article>
+    <article class="panel feature">
+      <div class="feature-icon">◷</div><div><b>Temporizador</b><small>Recordatorio de apagado</small></div>
+      <select id="timer"><option value="0">Desactivado</option><option value="15">15 minutos</option><option value="30">30 minutos</option><option value="60">60 minutos</option></select>
+    </article>
+  </section>
+
+  <section class="panel bands">
+    <div class="section-head"><span>BANDAS DE RADIO</span><span class="muted">RECEPCIÓN LOCAL</span></div>
+    <button class="band active" id="fmBand"><span class="band-icon">♫</span><span><b>FM</b><small>87.5 – 108 MHz · requiere receptor FM</small></span><span class="band-state">Disponible*</span></button>
+    <div class="band disabled"><span class="band-icon">〰</span><span><b>AM</b><small>AM / onda media</small></span><span class="band-state">No compatible</span></div>
+    <p class="hint">*La recepción FM depende del hardware, firmware y aplicación de radio del dispositivo. En el Moto G24, prueba la aplicación FM preinstalada y los audífonos con cable como antena.</p>
+  </section>
+
+  <section class="panel">
+    <div class="section-head"><span>MIS FAVORITOS</span><span class="muted" id="favCount">0 guardados</span></div>
+    <div id="favorites" class="favorites"><p class="empty">Todavía no has guardado frecuencias.</p></div>
+  </section>
+
+  <section class="panel about">
+    <b>Acerca de RADIO OFFLINE MAX</b>
+    <p>La aplicación funciona sin conexión y guarda tus preferencias en este dispositivo. No transmite ni retransmite emisoras.</p>
+    <p><b>Importante:</b> una aplicación web no puede convertir un teléfono en receptor AM/FM ni controlar el sintonizador interno sin una interfaz del sistema. Esta versión ofrece una interfaz offline y acceso orientativo a la radio del teléfono.</p>
+  </section>
+</main>
+<footer>RADIO OFFLINE MAX <span>·</span> FUNCIONAMIENTO LOCAL</footer>
+<script src="app.js"></script>
+</body></html>

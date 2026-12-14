@@ -1,0 +1,26 @@
+RADIO OFFLINE MAX
+=================
+
+Contenido:
+- Aplicación web local (HTML/CSS/JavaScript).
+- Favoritos guardados en el dispositivo.
+- Interfaz de sintonizador FM de referencia.
+- Sección AM marcada como no compatible.
+- PWA con caché offline para cuando se aloje en un servidor HTTPS.
+
+IMPORTANTE SOBRE LA RECEPCIÓN:
+Una web/PWA no puede acceder directamente al chip FM/AM del teléfono Android ni sintonizar frecuencias por sí sola. Esta aplicación no incluye un receptor de radio por software. En el Motorola Moto G24, abre la aplicación FM preinstalada del teléfono, si está disponible, y sigue sus indicaciones de antena (normalmente audífonos con cable). La frecuencia que se muestra dentro de esta web es solo una referencia visual y no controla la radio real.
+
+AM:
+El Moto G24 no tiene recepción AM confirmada. Esta versión la muestra como no compatible.
+
+CÓMO USAR:
+1. Extrae el ZIP.
+2. Abre index.html en un navegador para probar la interfaz.
+3. Para instalarla como PWA y disponer de caché offline, publícala en un alojamiento HTTPS y ábrela una vez con Internet. Después puede cargar los archivos almacenados sin conexión.
+4. Para escuchar FM real, abre la aplicación Radio FM del sistema.
+
+LÍMITES:
+- La PWA no puede lanzar de forma fiable la aplicación FM en todos los Android; el botón intenta una ruta genérica y puede no funcionar. Si falla, abre Radio FM manualmente.
+- No contiene emisoras online, enlaces de streaming ni retransmisión.
+- No puede mantener audio de radio FM en segundo plano desde el navegador.
